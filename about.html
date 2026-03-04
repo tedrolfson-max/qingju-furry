@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>关于我 | 青桔Furry</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .about-section {
+            padding: 120px 0 60px;
+            display: flex;
+            align-items: flex-start;
+            gap: 4rem;
+        }
+        
+        .about-image {
+            flex: 1;
+            position: relative;
+        }
+        
+        .about-image img {
+            width: 100%;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .about-content {
+            flex: 1.5;
+        }
+        
+        .contact-card {
+            background: white;
+            padding: 2rem;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-sm);
+            margin-top: 2rem;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+            color: var(--text-main);
+        }
+        
+        .contact-item i {
+            color: var(--primary-color);
+            font-size: 1.2rem;
+            width: 24px;
+            text-align: center;
+        }
+        
+        @media (max-width: 768px) {
+            .about-section {
+                flex-direction: column;
+                padding-top: 100px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 导航栏 -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <i class="fas fa-lemon" style="color: var(--primary-color);"></i> 青桔Furry
+                </a>
+                <div class="nav-links">
+                    <a href="index.html">首页</a>
+                    <a href="index.html#featured-hobbies">作品与科普</a>
+                    <a href="about.html" class="active">关于我</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 关于我主体 -->
+    <section class="about-section">
+        <div class="container" style="display: flex; flex-wrap: wrap; gap: 4rem;">
+            <div class="about-image">
+                <img src="images/about-photo.jpg" alt="我的照片">
+                <div style="position: absolute; bottom: -20px; right: -20px; background: white; padding: 1rem; border-radius: var(--radius-md); box-shadow: var(--shadow-sm);">
+                    <p style="font-family: var(--font-art); color: var(--primary-color); margin: 0;">热爱生活，分享美好</p>
+                </div>
+            </div>
+            
+            <div class="about-content">
+                <h1 class="section-title">关于我</h1>
+                <p style="margin-bottom: 1rem; font-size: 1.1rem; color: var(--text-main);">
+                    你好！我是这个网站的站长。
+                </p>
+                <p style="margin-bottom: 1rem; color: var(--text-light);">
+                    我是一名热爱创作的[你的身份]，平时最大的乐趣就是沉浸在绘画与手工的世界中。建立这个网站，是为了展示我的实体化作品与绘画稿件，同时也希望向大家科普充满魅力的福瑞（Furry）文化。
+                </p>
+                <p style="margin-bottom: 2rem; color: var(--text-light);">
+                    从一针一线的实体制作，到笔下的每一个原创角色，我相信创作本身就是一种与世界对话的方式。如果你对我的作品感兴趣，或者也想了解兽迷圈子，欢迎随时交流。
+                </p>
+                
+                <h2 style="font-size: 1.5rem; color: var(--secondary-color); margin-bottom: 1rem;">联系方式</h2>
+                <div class="contact-card">
+                    <div class="contact-item">
+                        <i class="fab fa-weixin"></i>
+                        <span>WeChat: QingJuML</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="far fa-envelope"></i>
+                        <span>Email: 591231480@qq.com</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo" style="font-family: var(--font-art); font-size: 1.5rem;">青桔Furry</div>
+            <div class="footer-links">
+                <a href="index.html">首页</a>
+                <a href="index.html#featured-hobbies">作品与科普</a>
+                <a href="about.html">关于我</a>
+            </div>
+            <div class="copyright">
+                &copy; 2026 青桔Furry 个人网站. Designed with <i class="fas fa-heart" style="color: #ff6b6b;"></i>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

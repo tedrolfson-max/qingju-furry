@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>青桔Furry | 个人展示与科普</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* 首页特有样式 */
+        .hero {
+            /* 背景图片加白色遮罩实现淡化效果 */
+            background: linear-gradient(rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.85)), url('images/hero-bg.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 导航栏 -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <i class="fas fa-lemon" style="color: var(--primary-color);"></i> 青桔Furry
+                </a>
+                <div class="nav-links">
+                    <a href="index.html" class="active">首页</a>
+                    <a href="#featured-hobbies">作品与科普</a>
+                    <a href="about.html">关于我</a>
+                </div>
+                <!-- 移动端菜单按钮 (暂略，可后续添加) -->
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero 区域 -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero" style="padding-top: 0; min-height: auto;">
+                <div class="hero-content">
+                    <h1 class="hero-title">你好，我是<span style="color: var(--primary-color);">青桔</span></h1>
+                    <p class="hero-subtitle">
+                        这里是我的个人小天地。展示我的实体化作品与绘画稿件，并带你了解有趣的福瑞（Furry）文化。
+                    </p>
+                    <div class="cta-buttons">
+                        <a href="#featured-hobbies" class="btn">探索作品</a>
+                        <a href="about.html" class="btn btn-outline">了解更多</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="decoration-circle" style="width: 300px; height: 300px; top: -20px; right: -20px;"></div>
+                    <div class="hero-img-wrapper">
+                        <!-- 个人照片 -->
+                        <img src="images/hero-avatar.jpg" alt="个人照片">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 精选展示区 -->
+    <section id="featured-hobbies" style="background-color: white;">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">作品 & 科普</h2>
+                <p class="section-desc">实体作品、绘画稿件与福瑞文化科普。</p>
+            </div>
+
+            <!-- 分类过滤器 -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <button class="filter-btn" data-filter="entity">实体化作品集</button>
+                <button class="filter-btn" data-filter="artwork">稿件分享</button>
+                <button class="filter-btn" data-filter="furry">福瑞科普</button>
+            </div>
+
+            <!-- 内容网格 -->
+            <div class="hobby-grid" id="hobby-grid">
+                <!-- 实体化作品 -->
+                <article class="card" data-category="entity">
+                    <div class="card-image">
+                        <img src="images/fursuit-cover.jpg" alt="个人兽装展示">
+                    </div>
+                    <div class="card-content">
+                        <span class="card-tag">实体化作品</span>
+                        <h3 class="card-title">个人兽装展示</h3>
+                        <p class="card-text">从选材到缝制，记录每一个细节的打磨过程。这是我倾注心血完成的实体作品。</p>
+                        <a href="fursuit-gallery.html" class="read-more">查看大图</a>
+                    </div>
+                </article>
+
+                <!-- 稿件分享 -->
+                <article class="card" data-category="artwork">
+                    <div class="card-image">
+                        <img src="images/artwork-cover.jpg" alt="原创角色设定稿">
+                    </div>
+                    <div class="card-content">
+                        <span class="card-tag">稿件分享</span>
+                        <h3 class="card-title">原创角色设定稿</h3>
+                        <p class="card-text">寻找委托人绘制的专属角色设定，包含三视图与表情差分。</p>
+                        <a href="artwork-gallery.html" class="read-more">查看详情</a>
+                    </div>
+                </article>
+
+                <!-- 福瑞科普 -->
+                <article class="card" data-category="furry">
+                    <div class="card-image">
+                        <img src="images/furry-intro.jpg" alt="Furry文化介绍">
+                    </div>
+                    <div class="card-content">
+                        <span class="card-tag">福瑞科普</span>
+                        <h3 class="card-title">Furry文化介绍</h3>
+                        <p class="card-text">什么是 Furry？兽设（Fursona）又是什么？带你了解这个充满想象力的圈子。</p>
+                        <a href="furry-intro.html" class="read-more">阅读更多</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 简短介绍区 -->
+    <section class="about-snippet">
+        <div class="container">
+            <div style="background-color: var(--primary-color); border-radius: var(--radius-lg); padding: var(--spacing-lg); color: white; display: flex; align-items: center; justify-content: space-between; gap: var(--spacing-md); flex-wrap: wrap;">
+                <div style="flex: 1; min-width: 300px;">
+                    <h2 style="font-family: var(--font-art); font-size: 2rem; margin-bottom: var(--spacing-sm);">关于青桔</h2>
+                    <p style="opacity: 0.9; margin-bottom: var(--spacing-md);">
+                        我是青桔，一名热爱Furry文化的创作者。这里展示了我亲手制作的兽装作品与原创角色设定稿。每一件作品都倾注了我的热情与心血，希望能让你感受到福瑞圈子的美好与纯粹。如果你也喜欢这些，欢迎与我交流！
+                    </p>
+                    <div class="social-links" style="justify-content: flex-start; gap: 1rem;">
+                        <span style="display: flex; align-items: center; gap: 0.5rem; background: rgba(255,255,255,0.9); color: var(--primary-color); padding: 0.5rem 1rem; border-radius: 20px; font-weight: bold;">
+                            <i class="fab fa-weixin"></i> QingJuML
+                        </span>
+                        <a href="mailto:591231480@qq.com" style="display: flex; align-items: center; gap: 0.5rem; background: rgba(255,255,255,0.9); color: var(--primary-color); padding: 0.5rem 1rem; border-radius: 20px; text-decoration: none; font-weight: bold;">
+                            <i class="far fa-envelope"></i> 591231480@qq.com
+                        </a>
+                    </div>
+                </div>
+                <div style="flex: 1; text-align: right; min-width: 200px;">
+                    <i class="fas fa-quote-right" style="font-size: 5rem; opacity: 0.2;"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo" style="font-family: var(--font-art); font-size: 1.5rem;">青桔Furry</div>
+            <div class="footer-links">
+                <a href="index.html">首页</a>
+                <a href="#featured-hobbies">作品与科普</a>
+                <a href="about.html">关于我</a>
+            </div>
+            <div class="copyright">
+                &copy; 2026 青桔Furry 个人网站. Designed with <i class="fas fa-heart" style="color: #ff6b6b;"></i>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

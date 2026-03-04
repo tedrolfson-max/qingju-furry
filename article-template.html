@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文章标题 | 青桔Furry</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .article-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 3rem;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-sm);
+            margin-top: -60px; /* 向上重叠一点 */
+            position: relative;
+            z-index: 10;
+        }
+        
+        .article-header {
+            text-align: center;
+            margin-bottom: 2rem;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 2rem;
+        }
+        
+        .article-title {
+            font-size: 2.5rem;
+            color: var(--secondary-color);
+            margin-bottom: 1rem;
+            font-family: var(--font-art);
+        }
+        
+        .article-meta {
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+        
+        .article-content {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--text-main);
+        }
+        
+        .article-content h2 {
+            font-size: 1.8rem;
+            color: var(--primary-color);
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .article-content p {
+            margin-bottom: 1.5rem;
+        }
+        
+        .article-content img {
+            width: 100%;
+            border-radius: var(--radius-sm);
+            margin: 1.5rem 0;
+            box-shadow: var(--shadow-sm);
+        }
+        
+        .article-content blockquote {
+            border-left: 4px solid var(--accent-color);
+            padding-left: 1rem;
+            margin: 1.5rem 0;
+            font-style: italic;
+            color: var(--text-light);
+            background-color: rgba(233, 196, 106, 0.1);
+            padding: 1rem;
+            border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+        }
+        
+        @media (max-width: 768px) {
+            .article-container {
+                padding: 1.5rem;
+                margin-top: -30px;
+            }
+            .article-title {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 导航栏 -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <i class="fas fa-lemon" style="color: var(--primary-color);"></i> 青桔Furry
+                </a>
+                <div class="nav-links">
+                    <a href="index.html">首页</a>
+                    <a href="index.html#featured-hobbies">作品与科普</a>
+                    <a href="about.html">关于我</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 顶部背景图 -->
+    <div style="height: 400px; background-color: var(--secondary-color); position: relative; overflow: hidden;">
+        <img src="https://placehold.co/1920x600/2A9D8F/FFFFFF?text=Cover+Image" alt="文章封面" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.6;">
+    </div>
+
+    <!-- 文章主体 -->
+    <section style="padding-top: 0;">
+        <div class="container">
+            <article class="article-container">
+                <header class="article-header">
+                    <h1 class="article-title">这里是文章标题</h1>
+                    <div class="article-meta">
+                        <span><i class="far fa-calendar"></i> 2026-03-04</span>
+                        <span style="margin: 0 10px;">|</span>
+                        <span><i class="far fa-folder"></i> 科普分类</span>
+                    </div>
+                </header>
+                
+                <div class="article-content">
+                    <p>这里是文章的导语部分。可以简要介绍文章的核心内容，吸引读者继续阅读。</p>
+                    
+                    <h2>第一部分标题</h2>
+                    <p>这里是正文内容。你可以自由地书写关于这个主题的任何知识、见解或故事。分段落书写会让阅读体验更好。</p>
+                    <img src="https://placehold.co/800x400/eee/999?text=Content+Image" alt="内容配图">
+                    
+                    <blockquote>
+                        这是一段引用的文字，或者需要强调的重点内容。
+                    </blockquote>
+                    
+                    <h2>第二部分标题</h2>
+                    <p>继续深入探讨主题。可以使用列表来整理信息：</p>
+                    <ul>
+                        <li>重点一：关于这个话题的一个重要方面。</li>
+                        <li>重点二：另一个需要注意的细节。</li>
+                        <li>重点三：总结性的观点。</li>
+                    </ul>
+                    
+                    <p>结语部分。感谢读者的阅读，并欢迎交流。</p>
+                </div>
+                
+                <div style="margin-top: 3rem; text-align: center; border-top: 1px solid #eee; padding-top: 2rem;">
+                    <a href="index.html#featured-hobbies" class="btn btn-outline"><i class="fas fa-arrow-left"></i> 返回目录</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo" style="font-family: var(--font-art); font-size: 1.5rem;">青桔Furry</div>
+            <div class="footer-links">
+                <a href="index.html">首页</a>
+                <a href="index.html#featured-hobbies">作品与科普</a>
+                <a href="about.html">关于我</a>
+            </div>
+            <div class="copyright">
+                &copy; 2026 青桔Furry 个人网站. Designed with <i class="fas fa-heart" style="color: #ff6b6b;"></i>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

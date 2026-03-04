@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>原创角色设定稿 | 青桔Furry</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .gallery-item {
+            position: relative;
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            aspect-ratio: 1 / 1;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+        
+        .gallery-item:hover {
+            transform: scale(1.02);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+            color: white;
+            padding: 1rem;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 导航栏 -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <i class="fas fa-lemon" style="color: var(--primary-color);"></i> 青桔Furry
+                </a>
+                <div class="nav-links">
+                    <a href="index.html">首页</a>
+                    <a href="index.html#featured-hobbies">作品与科普</a>
+                    <a href="about.html">关于我</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 页面标题 -->
+    <section class="page-header" style="padding-top: 120px; text-align: center; background-color: var(--bg-color);">
+        <div class="container">
+            <h1 class="section-title">原创角色设定稿</h1>
+            <p class="section-desc">收录了我的原创稿件与绘画练习。欢迎欣赏我的色彩世界。</p>
+        </div>
+    </section>
+
+    <!-- 图片展示区 -->
+    <section class="gallery-content">
+        <div class="container">
+            <div class="gallery-grid">
+                <!-- 图片项 1 -->
+                <div class="gallery-item">
+                    <img src="images/artwork/01.jpg" alt="设定稿 1">
+                    <div class="gallery-overlay">
+                        <h4>设定稿 1</h4>
+                    </div>
+                </div>
+                <!-- 图片项 2 -->
+                <div class="gallery-item">
+                    <img src="images/artwork/02.jpg" alt="设定稿 2">
+                    <div class="gallery-overlay">
+                        <h4>设定稿 2</h4>
+                    </div>
+                </div>
+                 <!-- 图片项 3 -->
+                 <div class="gallery-item">
+                    <img src="images/artwork/03.jpg" alt="设定稿 3">
+                    <div class="gallery-overlay">
+                        <h4>设定稿 3</h4>
+                    </div>
+                </div>
+                <!-- 图片项 4 -->
+                <div class="gallery-item">
+                    <img src="images/artwork/04.jpg" alt="设定稿 4">
+                    <div class="gallery-overlay">
+                        <h4>设定稿 4</h4>
+                    </div>
+                </div>
+                <!-- 图片项 5 -->
+                <div class="gallery-item">
+                    <img src="images/artwork/05.jpg" alt="设定稿 5">
+                    <div class="gallery-overlay">
+                        <h4>设定稿 5</h4>
+                    </div>
+                </div>
+                <!-- 图片项 6 -->
+                <div class="gallery-item">
+                    <img src="images/artwork/06.jpg" alt="设定稿 6">
+                    <div class="gallery-overlay">
+                        <h4>设定稿 6</h4>
+                    </div>
+                </div>
+                <!-- 图片项 7 -->
+                <div class="gallery-item">
+                    <img src="images/artwork/07.jpg" alt="设定稿 7">
+                    <div class="gallery-overlay">
+                        <h4>设定稿 7</h4>
+                    </div>
+                </div>
+                <!-- 图片项 8 -->
+                <div class="gallery-item">
+                    <img src="images/artwork/08.jpg" alt="设定稿 8">
+                    <div class="gallery-overlay">
+                        <h4>设定稿 8</h4>
+                    </div>
+                </div>
+                <!-- 图片项 9 -->
+                <div class="gallery-item">
+                    <img src="images/artwork/09.jpg" alt="设定稿 9">
+                    <div class="gallery-overlay">
+                        <h4>设定稿 9</h4>
+                    </div>
+                </div>
+                <!-- 图片项 10 -->
+                <div class="gallery-item">
+                    <img src="images/artwork/10.jpg" alt="设定稿 10">
+                    <div class="gallery-overlay">
+                        <h4>设定稿 10</h4>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="index.html#featured-hobbies" class="btn btn-outline"><i class="fas fa-arrow-left"></i> 返回首页</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo" style="font-family: var(--font-art); font-size: 1.5rem;">青桔Furry</div>
+            <div class="copyright">
+                &copy; 2026 青桔Furry 个人网站. Designed with <i class="fas fa-heart" style="color: #ff6b6b;"></i>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

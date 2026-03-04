@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>作品集 | 青桔Furry</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .gallery-item {
+            position: relative;
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            aspect-ratio: 1 / 1;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+        
+        .gallery-item:hover {
+            transform: scale(1.02);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+            color: white;
+            padding: 1rem;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 导航栏 -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <i class="fas fa-lemon" style="color: var(--primary-color);"></i> 青桔Furry
+                </a>
+                <div class="nav-links">
+                    <a href="index.html">首页</a>
+                    <a href="index.html#featured-hobbies">作品与科普</a>
+                    <a href="about.html">关于我</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 页面标题 -->
+    <section class="page-header" style="padding-top: 120px; text-align: center; background-color: var(--bg-color);">
+        <div class="container">
+            <h1 class="section-title">作品集标题</h1>
+            <p class="section-desc">这里是作品集的简短描述。</p>
+        </div>
+    </section>
+
+    <!-- 图片展示区 -->
+    <section class="gallery-content">
+        <div class="container">
+            <div class="gallery-grid">
+                <!-- 图片项 1 -->
+                <div class="gallery-item">
+                    <img src="https://placehold.co/600x600/264653/FFFFFF?text=Image+1" alt="作品1">
+                    <div class="gallery-overlay">
+                        <h4>作品名称 1</h4>
+                    </div>
+                </div>
+                <!-- 图片项 2 -->
+                <div class="gallery-item">
+                    <img src="https://placehold.co/600x600/2A9D8F/FFFFFF?text=Image+2" alt="作品2">
+                    <div class="gallery-overlay">
+                        <h4>作品名称 2</h4>
+                    </div>
+                </div>
+                 <!-- 图片项 3 -->
+                 <div class="gallery-item">
+                    <img src="https://placehold.co/600x600/E9C46A/FFFFFF?text=Image+3" alt="作品3">
+                    <div class="gallery-overlay">
+                        <h4>作品名称 3</h4>
+                    </div>
+                </div>
+                <!-- 更多图片... -->
+            </div>
+            
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="index.html#featured-hobbies" class="btn btn-outline"><i class="fas fa-arrow-left"></i> 返回首页</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo" style="font-family: var(--font-art); font-size: 1.5rem;">青桔Furry</div>
+            <div class="footer-links">
+                <a href="index.html">首页</a>
+                <a href="index.html#featured-hobbies">作品与科普</a>
+                <a href="about.html">关于我</a>
+            </div>
+            <div class="copyright">
+                &copy; 2026 青桔Furry 个人网站. Designed with <i class="fas fa-heart" style="color: #ff6b6b;"></i>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

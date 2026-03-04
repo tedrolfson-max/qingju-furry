@@ -59,7 +59,7 @@ if %errorlevel% neq 0 (
 
 echo.
 echo [5/5] Pushing to GitHub (a login window may appear)...
-git push -u origin main
+git push -u origin master
 
 echo.
 if %errorlevel% equ 0 (
